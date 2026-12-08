@@ -13,7 +13,7 @@
 ! giellatekno@uit.no or feedback@divvun.no
 !
 ! This is a GENERATED FILE which means any changes you make manually will probably be overwritten later. This LEXC file was extracted from Joshua Wilbur's Pite Saami lexcial database in FileMaker Pro. Translations and item numbers are from that database; see also https://sjelex.keeleressursid.ee
-! Generated at: 2026-09-19T18:24:40+03:00
+! Generated at: 2026-12-08T16:12:50+02:00
 
 !! # Pite Saami Verbs
 
@@ -1781,8 +1781,9 @@ tsáskadit:tsáskad2 V_ODD "walk across frozen snow" ; ! no. 2000
 tsávaldit:tsávald2 V_ODD "make or force one's way" ; ! no. 2001
 tseggidit:tseggid2 V_ODD "rise up" ; ! no. 91315
 tsibtsástit:tsibtsást V_ODD "pinch, nip, squeeze" ; ! no. 2006
+tsiehkastit:tsiehkast V_ODD "carve, scratch" ; ! no. 91796
 tsieladit:tsielad2 V_ODD "encourage a dog to bark" ; ! no. 5348
-tsieskastit:tsieskast V_ODD "puncture slightly with a needle or knife tip" ; ! no. 2647
+tsieskastit:tsieskast V_ODD "cut slightly with a needle or knife tip" ; ! no. 2647
 tsieskedit:tsiesked2 V_ODD "smart, hurt" ; ! no. 5787
 tsigastit:tsigast V_ODD "nag persistently and insistently" ; ! no. 2002
 tsihkkidit:tsihkkid2 V_ODD "light, ignite" ; ! no. 2405
