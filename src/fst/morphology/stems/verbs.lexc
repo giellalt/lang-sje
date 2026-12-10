@@ -13,7 +13,7 @@
 ! giellatekno@uit.no or feedback@divvun.no
 !
 ! This is a GENERATED FILE which means any changes you make manually will probably be overwritten later. This LEXC file was extracted from Joshua Wilbur's Pite Saami lexcial database in FileMaker Pro. Translations and item numbers are from that database; see also https://sjelex.keeleressursid.ee
-! Generated at: 2026-12-08T16:12:50+02:00
+! Generated at: 2026-12-10T14:51:08+02:00
 
 !! # Pite Saami Verbs
 
@@ -336,6 +336,7 @@ fámoduvvut:fámoduvv V_CONTR_UVVUT "become powerless, strengthless" ; ! no. 418
 fuolkajtuvvut:fu^Olkajtuvv V_CONTR_UVVUT "have a larger and larger family" ; ! no. 91772
 gávkaguvvut:gávkaguvv V_CONTR_UVVUT "become boring" ; ! no. 91765
 gieladuvvut:gieladuvv V_CONTR_UVVUT "loose one’s voice, become hoarse" ; ! no. 3876
+gieseduvvut:gieseduvv V_CONTR_UVVUT "be dragged, pulled" ; ! no. 91797
 gåhtjoduvvut:gåhtjoduvv V_CONTR_UVVUT "be commanded, be called" ; ! no. 3231
 hapsaguvvut:hapsaguvv V_CONTR_UVVUT "become smelly, take on an odor" ; ! no. 91766
 ijaduvvut+Use/NG:idjaduvv V_CONTR_UVVUT "be forced to sleep over due to the (suprizing) onset of night" ; ! no. 91085
